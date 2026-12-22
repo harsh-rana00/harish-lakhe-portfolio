@@ -59,17 +59,20 @@
 @media (hover:hover) and (pointer:fine){.magnetic-enabled button:not([disabled]):not([aria-controls^="resp-panel-"]),.magnetic-enabled a.rounded-full,.magnetic-enabled a.rounded-lg{translate:var(--mag-x,0px) var(--mag-y,0px);transition-property:color,background-color,border-color,box-shadow,opacity,transform,translate;transition-duration:.2s,.2s,.2s,.2s,.2s,.2s,.38s;transition-timing-function:ease,ease,ease,ease,ease,ease,cubic-bezier(.22,1.45,.36,1);will-change:translate}.magnetic-enabled [data-mag-active="1"]{transition-duration:.16s,.16s,.16s,.16s,.16s,.16s,.1s!important;transition-timing-function:ease,ease,ease,ease,ease,ease,cubic-bezier(.22,1,.36,1)!important}}
 @media (prefers-reduced-motion:reduce){.scroll-arrow-bounce{animation:none!important}.magnetic-enabled button,.magnetic-enabled a{translate:0 0!important}}
 
-/* Larger top navigation bar & highlighted brand name */
+/* Larger top navigation bar & Hero intro highlight */
 @keyframes navBrandShine{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
 .nav-bar-tall{height:4.75rem;max-width:78rem}
-.nav-brand-link{display:inline-flex;align-items:center;white-space:nowrap;font-weight:700;letter-spacing:-0.03em;font-size:1.45rem;line-height:1.1;transition:transform .25s cubic-bezier(.22,1,.36,1),filter .25s ease}
-.nav-brand-link:hover{transform:scale(1.03);filter:drop-shadow(0 0 18px rgba(139,124,255,.65))}
-.nav-brand-text{background:linear-gradient(100deg,#FFFFFF 0%,#ECE8FF 28%,#A79BFF 52%,#6EB4FF 76%,#FFFFFF 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(139,124,255,.42));animation:navBrandShine 5.5s ease-in-out infinite}
-.nav-brand-dot{color:#8B7CFF;filter:drop-shadow(0 0 10px rgba(139,124,255,.95))}
+.nav-brand-link{display:inline-flex;align-items:center;white-space:nowrap;font-weight:700;letter-spacing:-0.025em;font-size:1.35rem;line-height:1.1;color:#F5F5F7;transition:opacity .2s ease}
+.nav-brand-link:hover{opacity:.9}
+.nav-brand-text{color:#F5F5F7}
+.nav-brand-dot{color:#8B7CFF}
 .nav-pill-group{padding:.35rem .55rem;gap:.2rem}
 .nav-pill-link{padding:.48rem .95rem;font-size:.9rem}
 .nav-action-icon{width:2.6rem;height:2.6rem}
 .nav-action-resume{height:2.6rem;padding:0 1.2rem;font-size:.84rem}
-@media (min-width:640px){.nav-bar-tall{height:5.5rem}.nav-brand-link{font-size:1.65rem}}
-@media (min-width:1024px){.nav-brand-link{font-size:1.85rem}}
-@media (prefers-reduced-motion:reduce){.nav-brand-text{animation:none!important}}
+.hero-intro-large{font-size:1.35rem;line-height:1.2;letter-spacing:.08em;font-weight:700;text-transform:uppercase}
+.hero-intro-prefix{color:#C8C4E8}
+.hero-name-highlight{background:linear-gradient(100deg,#FFFFFF 0%,#ECE8FF 24%,#A79BFF 52%,#6EB4FF 78%,#FFFFFF 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(139,124,255,.48));animation:navBrandShine 5s ease-in-out infinite}
+@media (min-width:640px){.nav-bar-tall{height:5.5rem}.nav-brand-link{font-size:1.55rem}.hero-intro-large{font-size:1.85rem}}
+@media (min-width:1024px){.nav-brand-link{font-size:1.7rem}.hero-intro-large{font-size:2.35rem}}
+@media (prefers-reduced-motion:reduce){.hero-name-highlight{animation:none!important}}

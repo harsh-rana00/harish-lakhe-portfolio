@@ -799,7 +799,7 @@ function KE(){
     m.jsx(ZE,{}),
     m.jsxs(dt.div,{style:{y:heroY,opacity:heroOp},className:"relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8",children:[
       m.jsxs("div",{className:"max-w-4xl",children:[
-        m.jsx(dt.div,{initial:a?void 0:{opacity:0,y:14},animate:{opacity:1,y:0},transition:{duration:.6,delay:.12,ease:[.22,1,.36,1]},className:"mb-5 flex flex-wrap items-center gap-3",children:m.jsx("span",{className:"font-mono text-xs sm:text-[13px] font-medium uppercase tracking-[0.26em] text-[#8B7CFF]",children:Tt.intro})}),
+        m.jsx(dt.div,{initial:a?void 0:{opacity:0,y:14},animate:{opacity:1,y:0},transition:{duration:.55,delay:.1,ease:[.22,1,.36,1]},className:"mb-5 flex flex-wrap items-center gap-3",children:m.jsxs("span",{className:"hero-intro-large font-display",children:[m.jsx("span",{className:"hero-intro-prefix",children:"HI, I'M "}),m.jsx("span",{className:"hero-name-highlight",children:"HARISH LAKHE"})]})}),
         m.jsx(ra,{as:"h1",text:Tt.headline,inViewOnly:!1,delay:.18,className:"font-display text-4xl font-bold leading-[1.06] tracking-[-0.03em] text-[#F5F5F7] sm:text-6xl lg:text-[68px]"}),
         m.jsx(dt.p,{initial:a?void 0:{opacity:0,y:16},animate:{opacity:1,y:0},transition:{duration:.65,delay:.42,ease:[.22,1,.36,1]},className:"mt-4 font-display text-lg font-medium tracking-[-0.01em] text-[#F5F5F7]/85 sm:text-2xl",children:Tt.subheadline}),
         m.jsxs(dt.div,{initial:a?void 0:{opacity:0,y:16},animate:{opacity:1,y:0},transition:{duration:.65,delay:.52,ease:[.22,1,.36,1]},className:"mt-6 flex items-center gap-3",children:[
