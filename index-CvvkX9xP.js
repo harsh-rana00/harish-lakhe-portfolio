@@ -795,7 +795,7 @@ function KE(){
   heroY=cl(sp,[0,1],a?[0,0]:[0,-56]),
   heroOp=cl(sp,[0,.85],a?[1,1]:[1,.2]),
   l=r=>{const o=document.getElementById(r);o&&o.scrollIntoView({behavior:a?"auto":"smooth"})};
-  return m.jsxs("section",{ref:secRef,id:"home",className:"relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-[#090A0F] pt-24 pb-16",children:[
+  return m.jsxs("section",{ref:secRef,id:"home",className:"relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-[#090A0F] pt-28 pb-16",children:[
     m.jsx(ZE,{}),
     m.jsxs(dt.div,{style:{y:heroY,opacity:heroOp},className:"relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8",children:[
       m.jsxs("div",{className:"max-w-4xl",children:[
@@ -864,25 +864,25 @@ function IE(){
   V.useEffect(()=>{if(!c)return;const y=b=>{b.key==="Escape"&&f(!1)};window.addEventListener("keydown",y);return()=>window.removeEventListener("keydown",y);},[c]);
   const p=y=>{f(!1);const b=document.getElementById(y);b&&b.scrollIntoView({behavior:d?"auto":"smooth"})};
   return m.jsxs("header",{className:`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${r||c?"border-b border-white/10 bg-[#090A0F]/85 backdrop-blur-md":"border-b border-transparent bg-transparent"}`,children:[
-    m.jsxs("nav",{"aria-label":"Primary navigation",className:"mx-auto flex h-16 sm:h-[70px] w-full max-w-6xl items-center justify-between px-5 sm:px-8",children:[
-      m.jsxs("a",{href:"#home",onClick:y=>{y.preventDefault();p("home")},className:"group flex items-center whitespace-nowrap font-display text-lg sm:text-xl font-bold tracking-tight text-[#F5F5F7] transition-opacity hover:opacity-90",children:[
-        m.jsx("span",{children:"Harish Lakhe"}),
-        m.jsx("span",{className:"inline-block text-[#8B7CFF] transition-transform duration-300 group-hover:scale-125",children:"."})
+    m.jsxs("nav",{"aria-label":"Primary navigation",className:"nav-bar-tall mx-auto flex w-full items-center justify-between gap-4 px-5 sm:px-8",children:[
+      m.jsxs("a",{href:"#home",onClick:y=>{y.preventDefault();p("home")},className:"nav-brand-link group font-display",children:[
+        m.jsx("span",{className:"nav-brand-text",children:"Harish Lakhe"}),
+        m.jsx("span",{className:"nav-brand-dot inline-block transition-transform duration-300 group-hover:scale-125",children:"."})
       ]}),
-      m.jsx("ul",{className:"hidden lg:flex items-center gap-1 rounded-full border border-white/[0.08] bg-[#11131B]/65 px-2 py-1 backdrop-blur-sm",children:Xf.map(y=>{
+      m.jsx("ul",{className:"nav-pill-group hidden lg:flex items-center rounded-full border border-white/[0.1] bg-[#11131B]/72 backdrop-blur-md",children:Xf.map(y=>{
         const b=a===y.id;
-        return m.jsx("li",{children:m.jsxs("a",{href:`#${y.id}`,onClick:x=>{x.preventDefault();p(y.id)},"aria-current":b?"page":void 0,className:`relative block rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-colors duration-200 ${b?"text-[#F5F5F7]":"text-[#A1A4B0] hover:text-[#F5F5F7]"}`,children:[
-          b&&m.jsx(dt.span,{layoutId:"nav-rift-indicator",transition:{type:"spring",stiffness:420,damping:34},className:"absolute inset-0 -z-10 rounded-full bg-white/[0.08] ring-1 ring-[#8B7CFF]/45"}),
+        return m.jsx("li",{children:m.jsxs("a",{href:`#${y.id}`,onClick:x=>{x.preventDefault();p(y.id)},"aria-current":b?"page":void 0,className:`nav-pill-link relative block rounded-full font-medium transition-colors duration-200 ${b?"text-[#F5F5F7]":"text-[#A1A4B0] hover:text-[#F5F5F7]"}`,children:[
+          b&&m.jsx(dt.span,{layoutId:"nav-rift-indicator",transition:{type:"spring",stiffness:420,damping:34},className:"absolute inset-0 -z-10 rounded-full bg-white/[0.09] ring-1 ring-[#8B7CFF]/50"}),
           y.label
         ]})},y.id);
       })}),
-      m.jsxs("div",{className:"hidden lg:flex items-center gap-2.5",children:[
-        m.jsx("a",{href:Tt.linkedin,target:"_blank",rel:"noopener noreferrer","aria-label":"Harish Lakhe on LinkedIn",className:"flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-[#171923]/60 text-[#A1A4B0] transition-colors hover:border-[#8B7CFF]/50 hover:text-[#F5F5F7]",children:m.jsx(Dr,{className:"h-4 w-4"})}),
-        m.jsxs("a",{href:Tt.resumeUrl,download:Tt.resumeFileName,className:"inline-flex h-9 items-center gap-2 rounded-full border border-[#8B7CFF]/45 bg-[#8B7CFF]/12 px-4 text-xs font-medium tracking-wide text-[#F5F5F7] transition-all hover:border-[#8B7CFF] hover:bg-[#8B7CFF]/22",children:[m.jsx(Or,{className:"h-3.5 w-3.5"}),"Resume"]})
+      m.jsxs("div",{className:"hidden lg:flex items-center gap-3",children:[
+        m.jsx("a",{href:Tt.linkedin,target:"_blank",rel:"noopener noreferrer","aria-label":"Harish Lakhe on LinkedIn",className:"nav-action-icon flex items-center justify-center rounded-full border border-white/12 bg-[#171923]/65 text-[#A1A4B0] transition-colors hover:border-[#8B7CFF]/55 hover:text-[#F5F5F7]",children:m.jsx(Dr,{className:"h-4 w-4"})}),
+        m.jsxs("a",{href:Tt.resumeUrl,download:Tt.resumeFileName,className:"nav-action-resume inline-flex items-center gap-2 rounded-full border border-[#8B7CFF]/50 bg-[#8B7CFF]/14 font-medium tracking-wide text-[#F5F5F7] transition-all hover:border-[#8B7CFF] hover:bg-[#8B7CFF]/25",children:[m.jsx(Or,{className:"h-4 w-4"}),"Resume"]})
       ]}),
-      m.jsxs("div",{className:"flex lg:hidden items-center gap-2",children:[
-        m.jsxs("a",{href:Tt.resumeUrl,download:Tt.resumeFileName,"aria-label":"Download Resume",className:"inline-flex h-9 items-center gap-1.5 rounded-full border border-[#8B7CFF]/45 bg-[#8B7CFF]/12 px-3 text-xs font-medium text-[#F5F5F7]",children:[m.jsx(Or,{className:"h-3.5 w-3.5"}),"CV"]}),
-        m.jsx("button",{type:"button",onClick:()=>f(y=>!y),"aria-expanded":c,"aria-controls":"mobile-nav-drawer","aria-label":c?"Close navigation menu":"Open navigation menu",className:"flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-[#171923]/80 text-[#F5F5F7] transition-colors hover:border-[#8B7CFF]/50",children:c?m.jsx(ax,{className:"h-4 w-4"}):m.jsx(TE,{className:"h-4 w-4"})})
+      m.jsxs("div",{className:"flex lg:hidden items-center gap-2.5",children:[
+        m.jsxs("a",{href:Tt.resumeUrl,download:Tt.resumeFileName,"aria-label":"Download Resume",className:"inline-flex h-10 items-center gap-1.5 rounded-full border border-[#8B7CFF]/45 bg-[#8B7CFF]/12 px-3.5 text-xs font-medium text-[#F5F5F7]",children:[m.jsx(Or,{className:"h-3.5 w-3.5"}),"CV"]}),
+        m.jsx("button",{type:"button",onClick:()=>f(y=>!y),"aria-expanded":c,"aria-controls":"mobile-nav-drawer","aria-label":c?"Close navigation menu":"Open navigation menu",className:"flex h-10 w-10 items-center justify-center rounded-full border border-white/12 bg-[#171923]/80 text-[#F5F5F7] transition-colors hover:border-[#8B7CFF]/50",children:c?m.jsx(ax,{className:"h-4 w-4"}):m.jsx(TE,{className:"h-4 w-4"})})
       ]})
     ]}),
     m.jsx(Vr,{children:c&&m.jsx(dt.div,{id:"mobile-nav-drawer",initial:d?{opacity:0}:{opacity:0,height:0},animate:d?{opacity:1}:{opacity:1,height:"auto"},exit:d?{opacity:0}:{opacity:0,height:0},transition:{duration:.28,ease:[.22,1,.36,1]},className:"overflow-hidden border-t border-white/10 bg-[#090A0F]/95 backdrop-blur-xl lg:hidden",children:m.jsxs("div",{className:"mx-auto max-w-6xl px-5 py-5",children:[
